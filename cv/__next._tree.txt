@@ -1,0 +1,5 @@
+:HL["/_next/static/chunks/09qmc0gb.sovv.css","style"]
+:HL["/_next/static/chunks/05p5ijhiju_i0.css","style"]
+:HL["/_next/static/media/47df9ba1c7236d3b-s.p.0cqfp9mgbqxvb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"cv","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"eSeycQMe9E0_fF59RnALg"}
