@@ -1,24 +1,27 @@
 "use client";
 
-import { about } from "@/data/about";
-import { experience } from "@/data/experience";
-import { education } from "@/data/education";
-import { projects } from "@/data/projects";
+import { useLocale } from "@/context/LanguageContext";
+import LanguagePicker from "@/components/LanguagePicker";
 
 function printPage() {
   window.print();
 }
 
 export default function CVPage() {
-  const cvExperience = experience.filter((e) => e.includeInCV !== false);
-  const cvEducation = education.filter((e) => e.includeInCV !== false);
-  const cvProjects = projects.filter((p) => p.includeInCV !== false);
+  const { t } = useLocale();
+  const about = t.data.about;
+  const cvExperience = t.data.experience;
+  const cvEducation = t.data.education;
+  const cvProjects = t.data.projects;
 
   return (
     <div className="cv-page">
-      <button className="cv-print-btn" onClick={printPage}>
-        Print / PDF
-      </button>
+      <div className="flex justify-end items-center gap-4 mb-4">
+        <LanguagePicker />
+        <button className="cv-print-btn" onClick={printPage}>
+          {t.cv.printBtn}
+        </button>
+      </div>
 
       <header className="cv-header">
         <img
@@ -34,7 +37,7 @@ export default function CVPage() {
       </header>
 
       <section className="cv-section">
-        <h2 className="cv-section-label">About</h2>
+        <h2 className="cv-section-label">{t.cv.sectionLabels.about}</h2>
         <div className="cv-section-content">
           <p className="cv-about-text">
             {about.cvDescription}
@@ -43,7 +46,7 @@ export default function CVPage() {
       </section>
 
       <section className="cv-section">
-        <h2 className="cv-section-label">Experience</h2>
+        <h2 className="cv-section-label">{t.cv.sectionLabels.experience}</h2>
         <div className="cv-section-content">
           {cvExperience.map((entry, i) => (
             <div key={i} className="cv-entry">
@@ -53,13 +56,13 @@ export default function CVPage() {
               </div>
               <div className="cv-entry-company">{entry.company}</div>
               <p className="cv-entry-desc">
-                {entry.cvDescription || entry.description.replace(/<[^>]*>/g, "")}
+                {(entry as { cvDescription?: string }).cvDescription || entry.description.replace(/<[^>]*>/g, "")}
               </p>
               {entry.roles?.map((role, j) => (
                 <div key={j} className="cv-entry-role">
                   <div className="cv-entry-role-title">{role.title}</div>
                   <p className="cv-entry-role-desc">
-                    {role.cvDescription || role.description.replace(/<[^>]*>/g, "")}
+                    {role.description.replace(/<[^>]*>/g, "")}
                   </p>
                 </div>
               ))}
@@ -69,7 +72,7 @@ export default function CVPage() {
       </section>
 
       <section className="cv-section">
-        <h2 className="cv-section-label">Education</h2>
+        <h2 className="cv-section-label">{t.cv.sectionLabels.education}</h2>
         <div className="cv-section-content">
           {cvEducation.map((entry, i) => (
             <div key={i} className="cv-education-entry">
@@ -78,16 +81,13 @@ export default function CVPage() {
                 <span className="cv-entry-period">{entry.period}</span>
               </div>
               <div className="cv-education-school">{entry.institution}</div>
-              {entry.cvDescription && (
-                <p className="cv-education-desc">{entry.cvDescription}</p>
-              )}
             </div>
           ))}
         </div>
       </section>
 
       <section className="cv-section">
-        <h2 className="cv-section-label">Projects</h2>
+        <h2 className="cv-section-label">{t.cv.sectionLabels.projects}</h2>
         <div className="cv-section-content">
           <div className="cv-projects">
             {cvProjects.map((project, i) => (
@@ -95,7 +95,7 @@ export default function CVPage() {
                 <div className="cv-project-title">{project.title}</div>
                 <div className="cv-project-status">{project.status}</div>
                 <p className="cv-project-desc">
-                  {project.cvDescription || project.description.replace(/<[^>]*>/g, "")}
+                  {(project as { cvDescription?: string }).cvDescription || project.description.replace(/<[^>]*>/g, "")}
                 </p>
                 {project.tags && (
                   <div className="cv-project-tags">

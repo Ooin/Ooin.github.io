@@ -1,7 +1,12 @@
-import { gameJams, type GameJam } from "@/data/gamejams";
+"use client";
+
+import { useLocale } from "@/context/LanguageContext";
 import Reveal from "./Reveal";
 
-function GameJamCard({ jam }: { jam: GameJam }) {
+function GameJamCard({ jam }: { jam: { title: string; year: string; description: string; link?: string; theme?: string } }) {
+  const { t } = useLocale();
+  const sec = t.sections.gameJams;
+
   return (
     <Reveal>
       <div className="group bg-gray-800/50 backdrop-blur-sm border border-gray-700/50 rounded-2xl p-6 hover:border-blue-500/30 transition-all hover:shadow-lg hover:shadow-blue-500/5">
@@ -17,7 +22,7 @@ function GameJamCard({ jam }: { jam: GameJam }) {
           </div>
         </div>
         {jam.theme && (
-          <p className="text-xs text-gray-600 italic mb-3">Theme: {jam.theme}</p>
+          <p className="text-xs text-gray-600 italic mb-3">{sec.theme}: {jam.theme}</p>
         )}
         <p className="text-gray-400 text-sm leading-relaxed mb-4">{jam.description}</p>
         {jam.link && (
@@ -27,7 +32,7 @@ function GameJamCard({ jam }: { jam: GameJam }) {
             rel="noopener noreferrer"
             className="text-blue-400 hover:text-blue-300 text-sm inline-flex items-center gap-2"
           >
-            View Project <i className="fas fa-external-link-alt text-xs"></i>
+            {sec.viewProject} <i className="fas fa-external-link-alt text-xs"></i>
           </a>
         )}
       </div>
@@ -36,23 +41,24 @@ function GameJamCard({ jam }: { jam: GameJam }) {
 }
 
 export default function GameJams() {
+  const { t } = useLocale();
+  const sec = t.sections.gameJams;
+
   return (
     <section id="gamejams" className="py-24 px-6">
       <div className="max-w-6xl mx-auto">
         <Reveal>
           <div className="text-center mb-16">
-            <span className="text-blue-400 text-sm tracking-widest uppercase">Rapid prototyping</span>
+            <span className="text-blue-400 text-sm tracking-widest uppercase">{sec.label}</span>
             <h2 className="text-4xl md:text-5xl font-bold mt-2 mb-4">
-              Game <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">Jams</span>
+              Game <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">{sec.title}</span>
             </h2>
-            <p className="text-gray-400 max-w-2xl mx-auto">
-              Quick game development challenges that test creativity under pressure
-            </p>
+            <p className="text-gray-400 max-w-2xl mx-auto">{sec.description}</p>
           </div>
         </Reveal>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {gameJams.map((jam, index) => (
+          {t.data.gameJams.map((jam, index) => (
             <GameJamCard key={index} jam={jam} />
           ))}
         </div>

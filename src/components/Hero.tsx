@@ -1,6 +1,11 @@
-import { about } from "@/data/about";
+"use client";
+
+import { useLocale } from "@/context/LanguageContext";
 
 export default function Hero() {
+  const { t } = useLocale();
+  const about = t.data.about;
+
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       <div className="absolute inset-0">
@@ -24,7 +29,7 @@ export default function Hero() {
         </div>
 
         <p className="text-blue-400 text-sm tracking-widest uppercase mb-4 animate-fade-in-up" style={{ animationDelay: "0.1s" }}>
-          Hello World, I&apos;m
+          {t.hero.greeting}
         </p>
         <h1 className="text-5xl md:text-7xl font-bold mb-6 animate-fade-in-up" style={{ animationDelay: "0.2s" }}>
           <span className="bg-gradient-to-r from-white via-blue-200 to-purple-200 bg-clip-text text-transparent animate-gradient">
@@ -43,7 +48,7 @@ export default function Hero() {
             href="#about"
             className="px-8 py-3 bg-blue-500 hover:bg-blue-600 text-white rounded-full transition-all hover:scale-105 hover:shadow-lg hover:shadow-blue-500/25"
           >
-            Discover More
+            {t.hero.discover}
           </a>
           <a
             href="/cv"
@@ -51,7 +56,7 @@ export default function Hero() {
             rel="noopener noreferrer"
             className="px-8 py-3 border border-gray-600 hover:border-gray-400 text-gray-300 hover:text-white rounded-full transition-all hover:scale-105"
           >
-            Download CV <i className="fas fa-download ml-2 text-sm"></i>
+            {t.hero.downloadCv} <i className="fas fa-download ml-2 text-sm"></i>
           </a>
         </div>
 

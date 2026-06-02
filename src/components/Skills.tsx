@@ -1,4 +1,6 @@
-import { skills } from "@/data/skills";
+"use client";
+
+import { useLocale } from "@/context/LanguageContext";
 import Reveal from "./Reveal";
 
 interface SkillCardProps {
@@ -35,27 +37,29 @@ function SkillCard({ title, items, icon, color, delay = 0 }: SkillCardProps) {
 }
 
 export default function Skills() {
+  const { t } = useLocale();
+  const sec = t.sections.skills;
+  const skills = t.data.skills;
+
   return (
     <section id="skills" className="py-24 px-6">
       <div className="max-w-6xl mx-auto">
         <Reveal>
           <div className="text-center mb-16">
-            <span className="text-blue-400 text-sm tracking-widest uppercase">What I bring to the table</span>
+            <span className="text-blue-400 text-sm tracking-widest uppercase">{sec.label}</span>
             <h2 className="text-4xl md:text-5xl font-bold mt-2 mb-4">
-              My <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">Skills</span>
+              My <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">{sec.title}</span>
             </h2>
-            <p className="text-gray-400 max-w-2xl mx-auto">
-              A versatile toolkit built over years of diverse development experience
-            </p>
+            <p className="text-gray-400 max-w-2xl mx-auto">{sec.description}</p>
           </div>
         </Reveal>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <SkillCard title="Game Development" items={skills.gameDev} icon="fa-gamepad" color="blue-400" delay={0} />
-          <SkillCard title="Enterprise Tech" items={skills.enterprise} icon="fa-server" color="green-400" delay={100} />
-          <SkillCard title="Tools & IDEs" items={skills.tools} icon="fa-tools" color="yellow-400" delay={200} />
-          <SkillCard title="Soft Skills" items={skills.soft} icon="fa-brain" color="purple-400" delay={300} />
-          <SkillCard title="Spoken Languages" items={skills.spoken} icon="fa-language" color="pink-400" delay={400} />
+          <SkillCard title={sec.categories![0]} items={skills.gameDev} icon="fa-gamepad" color="blue-400" delay={0} />
+          <SkillCard title={sec.categories![1]} items={skills.enterprise} icon="fa-server" color="green-400" delay={100} />
+          <SkillCard title={sec.categories![2]} items={skills.tools} icon="fa-tools" color="yellow-400" delay={200} />
+          <SkillCard title={sec.categories![3]} items={skills.soft} icon="fa-brain" color="purple-400" delay={300} />
+          <SkillCard title={sec.categories![4]} items={skills.spoken} icon="fa-language" color="pink-400" delay={400} />
         </div>
       </div>
     </section>

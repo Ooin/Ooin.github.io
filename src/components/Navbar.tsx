@@ -1,18 +1,13 @@
 "use client";
 
 import { useState, useEffect } from "react";
-
-const navLinks = [
-  { href: "#about", label: "About" },
-  { href: "#skills", label: "Skills" },
-  { href: "#experience", label: "Experience" },
-  { href: "#projects", label: "Projects" },
-  { href: "#education", label: "Education" },
-];
+import { useLocale } from "@/context/LanguageContext";
+import LanguagePicker from "./LanguagePicker";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const { t } = useLocale();
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 50);
@@ -34,7 +29,7 @@ export default function Navbar() {
         </a>
 
         <div className="hidden md:flex items-center gap-8">
-          {navLinks.map((link) => (
+          {t.nav.map((link) => (
             <a
               key={link.href}
               href={link.href}
@@ -43,6 +38,7 @@ export default function Navbar() {
               {link.label}
             </a>
           ))}
+          <LanguagePicker />
         </div>
 
         <button
@@ -56,7 +52,7 @@ export default function Navbar() {
       {mobileOpen && (
         <div className="md:hidden bg-gray-900/95 backdrop-blur-md border-t border-white/5">
           <div className="flex flex-col px-6 py-4 gap-4">
-            {navLinks.map((link) => (
+            {t.nav.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
@@ -66,6 +62,9 @@ export default function Navbar() {
                 {link.label}
               </a>
             ))}
+            <div className="pt-2 border-t border-gray-800">
+              <LanguagePicker />
+            </div>
           </div>
         </div>
       )}

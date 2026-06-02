@@ -1,15 +1,21 @@
-import { currentlyPlaying } from "@/data/currently-playing";
+"use client";
+
+import { useLocale } from "@/context/LanguageContext";
 import Reveal from "./Reveal";
 
 export default function CurrentlyPlaying() {
+  const { t } = useLocale();
+  const sec = t.sections.currentlyPlaying;
+  const game = t.data.currentlyPlaying;
+
   return (
     <section id="currently-playing" className="py-24 px-6 bg-gray-900/50">
       <div className="max-w-6xl mx-auto">
         <Reveal>
           <div className="text-center mb-16">
-            <span className="text-blue-400 text-sm tracking-widest uppercase">What I'm playing</span>
+            <span className="text-blue-400 text-sm tracking-widest uppercase">{sec.label}</span>
             <h2 className="text-4xl md:text-5xl font-bold mt-2 mb-4">
-              Currently <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">Playing</span>
+              Currently <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">{sec.title}</span>
             </h2>
           </div>
         </Reveal>
@@ -19,8 +25,8 @@ export default function CurrentlyPlaying() {
             <div className="flex flex-col md:flex-row items-start gap-8">
               <div className="w-full md:w-48 h-64 md:h-48 rounded-xl overflow-hidden flex-shrink-0">
                 <img
-                  src={currentlyPlaying.image}
-                  alt={currentlyPlaying.title}
+                  src={game.image}
+                  alt={game.title}
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -30,26 +36,20 @@ export default function CurrentlyPlaying() {
                     <i className="fas fa-gamepad text-lg"></i>
                   </div>
                   <div>
-                    <h3 className="text-xl font-semibold text-white">{currentlyPlaying.title}</h3>
-                    <p className="text-sm text-gray-400">{currentlyPlaying.platform}</p>
+                    <h3 className="text-xl font-semibold text-white">{game.title}</h3>
+                    <p className="text-sm text-gray-400">{game.platform}</p>
                   </div>
                 </div>
-                {currentlyPlaying.hoursPlayed && (
-                  <p className="text-sm text-gray-500 mb-4">
-                    <i className="fas fa-clock mr-2"></i>
-                    {currentlyPlaying.hoursPlayed} hours played
-                  </p>
-                )}
-                <p className="text-gray-400 leading-relaxed">{currentlyPlaying.review}</p>
-                {currentlyPlaying.steamLink && (
+                <p className="text-gray-400 leading-relaxed">{game.review}</p>
+                {game.steamLink && (
                   <a
-                    href={currentlyPlaying.steamLink}
+                    href={game.steamLink}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 mt-4 text-blue-400 hover:text-blue-300 transition-colors"
                   >
                     <i className="fab fa-steam text-lg"></i>
-                    View on Steam
+                    {sec.viewOnSteam}
                   </a>
                 )}
               </div>

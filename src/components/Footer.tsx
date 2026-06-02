@@ -1,4 +1,10 @@
+"use client";
+
+import { useLocale } from "@/context/LanguageContext";
+
 export default function Footer() {
+  const { t } = useLocale();
+
   return (
     <footer id="footer" className="py-16 px-6 border-t border-gray-800">
       <div className="max-w-6xl mx-auto">
@@ -39,7 +45,7 @@ export default function Footer() {
           </div>
 
           <p className="text-gray-600 text-sm">
-            &copy; {new Date().getFullYear()} Marc Anglés Castillo. All rights reserved.
+            &copy; {new Date().getFullYear()} Marc Anglés Castillo. {t.footer.rights}
           </p>
         </div>
       </div>

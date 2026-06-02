@@ -1,7 +1,9 @@
-import { experience, type Role } from "@/data/experience";
+"use client";
+
+import { useLocale } from "@/context/LanguageContext";
 import Reveal from "./Reveal";
 
-function TimelineEntry({ entry, index }: { entry: Role; index: number }) {
+function TimelineEntry({ entry, index }: { entry: { title: string; company: string; logo: string; period: string; description: string; roles?: { title: string; description: string }[] }; index: number }) {
   return (
     <Reveal delay={index * 150}>
       <div className="relative pl-12 pb-16 last:pb-0 group">
@@ -47,23 +49,24 @@ function TimelineEntry({ entry, index }: { entry: Role; index: number }) {
 }
 
 export default function Experience() {
+  const { t } = useLocale();
+  const sec = t.sections.experience;
+
   return (
     <section id="experience" className="py-24 px-6">
       <div className="max-w-6xl mx-auto">
         <Reveal>
           <div className="mb-16">
-            <span className="text-blue-400 text-sm tracking-widest uppercase">Where I&apos;ve worked</span>
+            <span className="text-blue-400 text-sm tracking-widest uppercase">{sec.label}</span>
             <h2 className="text-4xl md:text-5xl font-bold mt-2 mb-4">
-              <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">Experience</span>
+              <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">{sec.title}</span>
             </h2>
-            <p className="text-gray-400 max-w-2xl">
-              My professional journey through the tech industry
-            </p>
+            <p className="text-gray-400 max-w-2xl">{sec.description}</p>
           </div>
         </Reveal>
 
         <div className="max-w-3xl">
-          {experience.map((entry, index) => (
+          {t.data.experience.map((entry, index) => (
             <TimelineEntry key={index} entry={entry} index={index} />
           ))}
         </div>

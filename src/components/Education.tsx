@@ -1,7 +1,9 @@
-import { education, type Education } from "@/data/education";
+"use client";
+
+import { useLocale } from "@/context/LanguageContext";
 import Reveal from "./Reveal";
 
-function EducationCard({ entry, index }: { entry: Education; index: number }) {
+function EducationCard({ entry, index }: { entry: { title: string; institution: string; logo: string }; index: number }) {
   return (
     <Reveal delay={index * 100}>
       <div className="group bg-gray-800/50 backdrop-blur-sm border border-gray-700/50 rounded-2xl p-6 hover:border-blue-500/30 transition-all hover:shadow-lg hover:shadow-blue-500/5">
@@ -26,20 +28,23 @@ function EducationCard({ entry, index }: { entry: Education; index: number }) {
 }
 
 export default function Education() {
+  const { t } = useLocale();
+  const sec = t.sections.education;
+
   return (
     <section id="education" className="py-24 px-6">
       <div className="max-w-6xl mx-auto">
         <Reveal>
           <div className="text-center mb-16">
-            <span className="text-blue-400 text-sm tracking-widest uppercase">Academic background</span>
+            <span className="text-blue-400 text-sm tracking-widest uppercase">{sec.label}</span>
             <h2 className="text-4xl md:text-5xl font-bold mt-2 mb-4">
-              <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">Education</span>
+              <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">{sec.title}</span>
             </h2>
           </div>
         </Reveal>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {education.map((entry, index) => (
+          {t.data.education.map((entry, index) => (
             <EducationCard key={index} entry={entry} index={index} />
           ))}
         </div>
