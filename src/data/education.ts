@@ -3,6 +3,8 @@ export interface Education {
   institution: string;
   logo: string;
   period: string;
+  cvDescription?: string;
+  includeInCV?: boolean;
 }
 
 export const education: Education[] = [

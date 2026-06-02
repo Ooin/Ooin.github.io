@@ -7,6 +7,7 @@ export const about = {
     Shipped interactive systems for <b>Qatar Museum of Natural History</b>, developed multiple game prototypes, and contributed to enterprise cloud infrastructure serving thousands of users.<br/>
     Well versed in <a href="https://agilemanifesto.org">Agile Methodology</a>, with experience leading technical initiatives and managing deployments for distributed teams.<br/>
     When not coding, I foster orphaned kittens with my partner, enjoy board games, woodworking, and inline skating.`,
+  cvDescription: `Game Developer with 9+ years of experience including Unity/Unreal Engine development. Computer Engineering graduate from Universitat de Barcelona. Shipped interactive systems for Qatar Museum of Natural History.`,
   personalTraits: [
     "Game Programmer",
     "Serious Games",

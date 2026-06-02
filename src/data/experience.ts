@@ -4,7 +4,9 @@ export interface Role {
   logo: string;
   period: string;
   description: string;
-  roles?: { title: string; description: string }[];
+  cvDescription?: string;
+  includeInCV?: boolean;
+  roles?: { title: string; description: string; cvDescription?: string }[];
 }
 
 export const experience: Role[] = [
@@ -14,6 +16,7 @@ export const experience: Role[] = [
     logo: "/images/logos/nakshi.png",
     period: "October 2024 - ongoing",
     description: `Currently working full time as an IT consultant and technician. Assisting our customers by building custom solutions for their IT need such as ERP customization in Python, Javascript and CSS, data migration with golang scripting, deployment of network and cloud infrastructure and more. I'm colaborating in the development of a Unity passion project, a voxel style tower defense. The project focus strongly in its architecture using an inhouse design.`,
+    cvDescription: `IT consultant & Unity developer. Building custom solutions (ERP, data migration, cloud infra) and collaborating on a voxel tower defense game.`,
   },
   {
     title: "Cloud Developer",
@@ -21,6 +24,7 @@ export const experience: Role[] = [
     logo: "/images/logos/GFT_logo.jpeg",
     period: "October 2017 - September 2024",
     description: `This team was developing a custom and native version of <a href="https://www.redhat.com/en/technologies/cloud-computing/openshift">Openshift</a> for Google Cloud. We worked with github actions and <a href="https://www.terraform.io">Terraform</a> to deploy solutions when merging changes to the main branch.`,
+    cvDescription: `Cloud developer working on a custom OpenShift version for Google Cloud. Used GitHub Actions & Terraform for CI/CD.`,
     roles: [
       {
         title: "Salesforce and Kimble administrator",
