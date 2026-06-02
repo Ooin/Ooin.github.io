@@ -2,6 +2,8 @@ export interface Project {
   title: string;
   image: string;
   description: string;
+  cvDescription?: string;
+  includeInCV?: boolean;
   link?: string;
   status: "in-development" | "released" | "prototype" | "archived" | "early-work";
   tags?: string[];

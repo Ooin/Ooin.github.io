@@ -46,7 +46,7 @@ export default function Hero() {
             Discover More
           </a>
           <a
-            href={about.pdfResume}
+            href="/cv"
             target="_blank"
             rel="noopener noreferrer"
             className="px-8 py-3 border border-gray-600 hover:border-gray-400 text-gray-300 hover:text-white rounded-full transition-all hover:scale-105"
