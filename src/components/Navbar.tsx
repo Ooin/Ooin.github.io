@@ -34,12 +34,13 @@ export default function Navbar() {
         solid ? "bg-paper border-line" : "bg-mustard border-transparent"
       }`}
     >
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-6 px-5 sm:px-8">
+      <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_14rem]">
+      <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-6 px-5 sm:px-8">
         <a href="#" className="display text-2xl tracking-tight">
           {t.data.about.name}
         </a>
 
-        <div className="hidden items-center gap-7 md:flex">
+        <div className="hidden items-center gap-7 md:flex lg:hidden">
           <ul className="flex items-center gap-6">
             {t.nav.map((link) => (
               <li key={link.href}>
@@ -65,6 +66,12 @@ export default function Navbar() {
         >
           <i className={`fas ${mobileOpen ? "fa-xmark" : "fa-bars"} text-xl`} aria-hidden="true"></i>
         </button>
+      </div>
+
+      {/* Wide screens: the language picker heads the section timeline column */}
+      <div className="hidden h-16 items-center border-l border-line bg-paper px-7 lg:flex">
+        <LanguagePicker />
+      </div>
       </div>
 
       {mobileOpen && (
