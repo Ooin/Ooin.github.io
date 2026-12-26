@@ -80,12 +80,49 @@ img {
   font-style: italic;
 }
 
+.cv-header-contact {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+  font-size: 9px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.cv-header-contact a {
+  color: #888;
+  text-decoration: none;
+}
+
+.cv-header-contact a:hover {
+  color: #111;
+}
+
+.cv-header-contact span,
+.cv-header-contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.cv-icon {
+  display: inline-block;
+  flex-shrink: 0;
+}
+
 /* --- Print button --- */
-.cv-print-btn {
+.cv-toolbar {
   position: fixed;
   top: 16px;
   right: 16px;
   z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.cv-print-btn {
   padding: 8px 16px;
   background: #111;
   color: #fff;
@@ -104,6 +141,10 @@ img {
 @media print {
   .cv-print-btn {
     display: none;
+  }
+
+  .print-hidden {
+    display: none !important;
   }
 }
 

@@ -16,7 +16,7 @@ export default function CVPage() {
 
   return (
     <div className="cv-page">
-      <div className="flex justify-end items-center gap-4 mb-4">
+      <div className="cv-toolbar print-hidden">
         <LanguagePicker />
         <button className="cv-print-btn" onClick={printPage}>
           {t.cv.printBtn}
@@ -33,6 +33,16 @@ export default function CVPage() {
           <h1 className="cv-header-name">{about.name}</h1>
           <p className="cv-header-title">{about.title}</p>
           <p className="cv-header-tagline">{about.tagline}</p>
+          <div className="cv-header-contact">
+            <span>
+              <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="2" className="cv-icon"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4L12 13 2 4"/></svg>
+              m.angles@nakshisoft.com
+            </span>
+            <a href="https://ooin.github.io" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="2" className="cv-icon"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg>
+              ooin.github.io
+            </a>
+          </div>
         </div>
       </header>
 
@@ -93,7 +103,7 @@ export default function CVPage() {
             {cvProjects.map((project, i) => (
               <div key={i} className="cv-project-card">
                 <div className="cv-project-title">{project.title}</div>
-                <div className="cv-project-status">{project.status}</div>
+                <div className="cv-project-status">{t.sections.projects.statuses?.[project.status] ?? project.status}</div>
                 <p className="cv-project-desc">
                   {(project as { cvDescription?: string }).cvDescription || project.description.replace(/<[^>]*>/g, "")}
                 </p>

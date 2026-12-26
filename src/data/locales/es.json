@@ -1,0 +1,224 @@
+{
+  "nav": [
+    { "href": "#about", "label": "Sobre mí" },
+    { "href": "#skills", "label": "Habilidades" },
+    { "href": "#experience", "label": "Experiencia" },
+    { "href": "#projects", "label": "Proyectos" },
+    { "href": "#education", "label": "Formación" }
+  ],
+  "hero": {
+    "greeting": "Hola Mundo, soy",
+    "discover": "Descúbreme",
+    "downloadCv": "Descargar CV"
+  },
+  "sections": {
+    "about": { "label": "Sobre mí", "title": "Quién soy", "description": "Una visión rápida de quién soy y qué hago" },
+    "achievements": { "label": "Por qué contratarme", "title": "Logros clave", "description": "Un resumen de lo que aporto" },
+    "skills": { "label": "Qué aporto", "title": "Mis habilidades", "description": "Un conjunto de herramientas versátil construido durante años de experiencia diversa en desarrollo", "categories": ["Desarrollo de juegos", "Tecnología empresarial", "Herramientas e IDEs", "Habilidades blandas", "Idiomas"] },
+    "experience": { "label": "Dónde he trabajado", "title": "Experiencia", "description": "Mi recorrido profesional por la industria tecnológica" },
+    "projects": { "label": "Lo que he creado", "title": "Proyectos destacados", "description": "Una muestra de mi trabajo en desarrollo de juegos, aplicaciones web y experimentos creativos", "viewProject": "Ver proyecto", "inDevelopment": "En desarrollo", "seeMoreGithub": "Más en GitHub", "statuses": { "in-development": "En desarrollo", "released": "Publicado", "prototype": "Prototipo", "archived": "Archivado", "early-work": "Primeros trabajos" } },
+    "gameJams": { "label": "Prototipado rápido", "title": "Game Jams", "description": "Retos de desarrollo rápido de juegos que ponen a prueba la creatividad bajo presión", "theme": "Tema", "viewProject": "Ver proyecto" },
+    "currentlyPlaying": { "label": "Qué estoy jugando", "title": "Jugando ahora", "hoursPlayed": "horas jugadas", "viewOnSteam": "Ver en Steam" },
+    "education": { "label": "Formación académica", "title": "Formación" }
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados."
+  },
+  "cv": {
+    "printBtn": "Imprimir / PDF",
+    "sectionLabels": {
+      "about": "Sobre mí",
+      "experience": "Experiencia",
+      "education": "Formación",
+      "projects": "Proyectos"
+    }
+  },
+  "data": {
+    "about": {
+      "name": "Marc Anglés",
+      "title": "Desarrollador de juegos | Especialista en Unity y Unreal",
+      "tagline": "creando experiencias interactivas con Unity y Unreal Engine, entusiasta de los juegos de mesa, maker y patinador en línea.",
+      "description": "<b>Desarrollador de juegos</b> con <b>más de 9 años</b> de experiencia en programación, incluyendo <b>más de 2 años</b> en Unity/Unreal Engine. Actualmente trabajando en Nakshisoft mientras colaboro en un proyecto de tower defense voxel con arquitectura personalizada.<br/>\n    Estudié Ingeniería Informática en la <b>UB - Universitat de Barcelona</b>.<br/>\n    Entregué sistemas interactivos para el <b>Museo de Historia Natural de Qatar</b>, desarrollé múltiples prototipos de juegos y contribuí a infraestructura cloud empresarial que sirve a miles de usuarios.<br/>\n    Versado en <a href=\"https://agilemanifesto.org\">Metodología Ágil</a>, con experiencia liderando iniciativas técnicas y gestionando despliegues para equipos distribuidos.<br/>\n    Cuando no estoy programando, cuido gatitos huérfanos con mi pareja, disfruto de los juegos de mesa, la carpintería y el patinaje en línea.",
+      "cvDescription": "Desarrollador de juegos con más de 9 años de experiencia incluyendo Unity/Unreal Engine. Graduado en Ingeniería Informática por la Universitat de Barcelona. Entregué sistemas interactivos para el Museo de Historia Natural de Qatar.",
+      "personalTraits": ["Programador de juegos", "Serious Games", "Especialista en Unity", "Desarrollador Unreal", "Aprendiz rápido", "Mentalidad de ingeniería", "Solucionador de problemas", "Jugador de equipo", "Cuidador de gatitos voluntario", "Entusiasta culinario", "Entusiasta de impresión 3D", "Diseñador de juegos de mesa"]
+    },
+    "experience": [
+      {
+        "title": "Consultor IT y desarrollador Unity",
+        "company": "Nakshisoft",
+        "logo": "/images/logos/nakshi.png",
+        "period": "Octubre 2024 - actualidad",
+        "description": "Trabajando a tiempo completo como consultor IT y técnico. Ayudo a nuestros clientes creando soluciones personalizadas para sus necesidades informáticas como personalización de ERP en Python, Javascript y CSS, migración de datos con golang, despliegue de red e infraestructura cloud y más. Colaboro en el desarrollo de un proyecto apasionante en Unity, un tower defense de estilo voxel. El proyecto se centra fuertemente en su arquitectura utilizando un diseño propio.",
+        "cvDescription": "Consultor IT y desarrollador Unity. Creando soluciones personalizadas (ERP, migración de datos, infraestructura cloud) y colaborando en un juego tower defense voxel."
+      },
+      {
+        "title": "Desarrollador Cloud",
+        "company": "GFT Iberia",
+        "logo": "/images/logos/GFT_logo.jpeg",
+        "period": "Octubre 2017 - Septiembre 2024",
+        "description": "Este equipo desarrollaba una versión personalizada y nativa de Openshift para Google Cloud. Trabajábamos con github actions y Terraform para desplegar soluciones al fusionar cambios en la rama principal.",
+        "cvDescription": "Desarrollador cloud trabajando en una versión personalizada de OpenShift para Google Cloud. Uso de GitHub Actions y Terraform para CI/CD.",
+        "roles": [
+          {
+            "title": "Administrador de Salesforce y Kimble",
+            "description": "Implementación de nuevas funcionalidades en la organización Salesforce de la empresa. También ayudé a gestionar el despliegue de actualizaciones de los proveedores de soluciones. Atención a toda la empresa centrándome en problemas técnicos más que funcionales. Era el principal responsable de estas tareas en el equipo."
+          },
+          {
+            "title": "Desarrollador Java Junior",
+            "description": "Un proyecto legacy para Deutsche Bank España y Portugal. Desarrollamos nuevas funcionalidades con JSP y Spring para la calculadora de hipotecas y préstamos interna de DB. Las tareas del equipo se gestionaban con Agile y se registraban con un tablero Jira vinculado a los commits de git. También utilizamos Spring Boot para implementar APIs RESTful como parte de la modernización del proyecto."
+          }
+        ]
+      },
+      {
+        "title": "Desarrollador Junior Unity y Unreal Engine 4",
+        "company": "3DTechOmegaZeta",
+        "logo": "/images/logos/3DTechOmegaZeta_logo.png",
+        "period": "Julio 2016 - Junio 2017",
+        "description": "Desarrollo de un modelo 3D de proteínas y otros sistemas biológicos interactivos con Unity y Unreal Engine. También colaboré en un mock para una demo Android VR del sistema en Unity. Desarrollé dos sistemas de pantalla interactiva para el Museo de Historia Natural de Doha, Qatar, en Mono y Unreal.",
+        "cvDescription": "Desarrollé modelos 3D interactivos y sistemas de visualización para museos utilizando Unity, Unreal Engine y Mono."
+      },
+      {
+        "title": "Desarrollador Java Junior",
+        "company": "GFT Iberia",
+        "logo": "/images/logos/GFT_logo.jpeg",
+        "period": "Junio 2015 - Julio 2016",
+        "description": "Mi primer trabajo como desarrollador. Trabajábamos con Java EE y Spring para un proyecto de 20 años para Deutsche Bank Alemania. Como el equipo era bastante grande, las reuniones ágiles eran una parte importante para el buen funcionamiento del proyecto.",
+        "cvDescription": "Primer rol como desarrollador Java utilizando Java EE y Spring en un proyecto legacy de Deutsche Bank."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Puzzle Maker",
+        "image": "/images/projects/puzzlemaker.png",
+        "description": "Un clon de OneUp Puzzle con capacidades de pencilmark y teclado facilitado para smartphone. Tiene inicio de sesión y un diseñador de puzzles. Desarrollado en Next.js.",
+        "link": "https://ooin.github.io/PuzzleMaker/",
+        "status": "released",
+        "tags": ["Next.js", "React", "Typescript"]
+      },
+      {
+        "title": "Voxel Defense",
+        "image": "/images/projects/voxeldefense.png",
+        "description": "Tower defense ligero con arquitectura personalizada. Sin entrada de artista: todos los modelos y efectos creados en el motor usando Unity.",
+        "status": "in-development",
+        "tags": ["Unity", "Arquitectura personalizada", "Arte Voxel"]
+      },
+      {
+        "title": "Proyecto de Programación Junior Unity",
+        "image": "/images/projects/ProgramminTheory.png",
+        "description": "Proyecto educativo que demuestra los principios de POO: Abstracción, Encapsulamiento, Herencia y Polimorfismo en Unity.",
+        "link": "https://github.com/Ooin/Programming-Theory-in-Action",
+        "status": "released",
+        "tags": ["Unity", "C#", "Educación"]
+      },
+      {
+        "title": "React Refs and Portals",
+        "image": "/images/projects/reactRefsAndPortals.png",
+        "description": "Juego basado en navegador que explora React Refs y Portals - una inmersión profunda en las funcionalidades avanzadas de React.",
+        "link": "https://github.com/Ooin/ReactRefsAndPortals",
+        "status": "released",
+        "tags": ["React", "TypeScript", "Mecánicas de juego"]
+      },
+      {
+        "title": "Quarto UE4",
+        "image": "/images/projects/quarto.gif",
+        "description": "Prototipo de juego de mesa en UE4 Blueprints, desarrollado en un par de semanas como proyecto de refresco.",
+        "link": "https://dtritus.itch.io/quarto-in-ue",
+        "status": "released",
+        "tags": ["Unreal Engine 4", "Blueprints", "Juego de mesa"]
+      },
+      {
+        "title": "Proyecto de Fin de Carrera - Generador de Terreno",
+        "image": "/images/projects/TFG.png",
+        "description": "Generador de terreno en Unity utilizando ruido gaussiano. Genera subconjuntos de islas aleatorias exportables como mapas de altitud en escala de grises.",
+        "link": "https://github.com/Ooin/TFG2015",
+        "status": "early-work",
+        "tags": ["Unity", "C#", "Generación procedural"]
+      },
+      {
+        "title": "Lightless - Global Game Jam 2014",
+        "image": "/images/projects/lightless.png",
+        "description": "Shooter de desplazamiento lateral sobre pesadillas. Colaboré con desconocidos en GGJ2014 usando Raylib.",
+        "link": "https://github.com/Ooin/GameJam2014",
+        "status": "early-work",
+        "tags": ["Raylib", "C++", "Game Jam"]
+      }
+    ],
+    "education": [
+      {
+        "title": "Grado en Ingeniería Informática",
+        "institution": "Universitat de Barcelona (2011 - 2015)",
+        "logo": "/images/logos/ub.jpeg",
+        "period": "2011 - 2015"
+      },
+      {
+        "title": "Desarrollo de juegos con Unreal Engine de 0 a profesional",
+        "institution": "Udemy, Carlos Coronado (2024)",
+        "logo": "/images/logos/udemy.png",
+        "period": "2024"
+      },
+      {
+        "title": "Curso introductorio de Java",
+        "institution": "Luz TI (2015)",
+        "logo": "/images/logos/luzti.jpeg",
+        "period": "2015"
+      },
+      {
+        "title": "Google Cloud: Associate Cloud Engineer",
+        "institution": "En línea, Google Platform (2023)",
+        "logo": "/images/logos/gcp.png",
+        "period": "2023"
+      },
+      {
+        "title": "Unity Junior Programmer",
+        "institution": "En línea, Unity Technologies (2025)",
+        "logo": "/images/logos/unity-junior-programmer.png",
+        "period": "2025"
+      }
+    ],
+    "achievements": [
+      {
+        "icon": "fa-gamepad",
+        "title": "Más de 9 años de desarrollo",
+        "description": "Desde Java empresarial hasta juegos Unity/Unreal - adaptado a múltiples tecnologías"
+      },
+      {
+        "icon": "fa-museum",
+        "title": "Sistemas para museos entregados",
+        "description": "Construidos sistemas interactivos de 3 pantallas para el Museo de Historia Natural de Qatar"
+      },
+      {
+        "icon": "fa-code-branch",
+        "title": "Más de 50 repositorios en GitHub",
+        "description": "Contribuidor activo con prototipos de juegos, herramientas y proyectos de aprendizaje"
+      },
+      {
+        "icon": "fa-users",
+        "title": "Equipos multifuncionales",
+        "description": "Lideré iniciativas técnicas en GFT (600+ empleados) y Nakshisoft"
+      }
+    ],
+    "skills": {
+      "gameDev": ["Unity", "Unreal Engine 4/5", "C#", "C++", "Arquitectura de juegos", "MonoGame", "Godot", "Programación de shaders", "Matemáticas 3D", "Game Jams"],
+      "enterprise": ["Spring Boot", "Java", "RESTful APIs", "Docker", "Terraform", "Google Cloud", "Salesforce", "JavaScript", "Python", "Go"],
+      "tools": ["IntelliJ IDEA", "Visual Studio", "Git", "Jira", "Blender (básico)", "Tailwind CSS", "Bootstrap", "PL/SQL"],
+      "soft": ["Solucionador de problemas", "Jugador de equipo", "Aprendiz rápido", "Ágil/Scrum", "Defensor del código limpio"],
+      "spoken": ["Español nativo", "Catalán nativo", "Inglés fluido"]
+    },
+    "gameJams": [
+      {
+        "title": "Global Game Jam 2014",
+        "year": "2014",
+        "description": "Construí 'Lightless' - un shooter de desplazamiento lateral sobre pesadillas usando Raylib. Primera experiencia en game jam.",
+        "link": "https://github.com/Ooin/GameJam2014",
+        "theme": "No vemos las cosas como son, las vemos como somos"
+      }
+    ],
+    "currentlyPlaying": {
+      "title": "Slay the Spire 2",
+      "platform": "Steam (Early Access)",
+      "image": "/images/games/slay-the-spire-2.jpg",
+      "review": "La secuela mejora el roguelike deckbuilder original con nuevos personajes, mecánicas y una rejugabilidad infinita. Actualmente adicto a las ascensiones del 'Watcher'.",
+      "steamLink": "https://store.steampowered.com/app/3100000/Slay_the_Spire_2/"
+    }
+  }
+}

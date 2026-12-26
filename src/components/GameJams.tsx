@@ -51,7 +51,7 @@ export default function GameJams() {
           <div className="text-center mb-16">
             <span className="text-blue-400 text-sm tracking-widest uppercase">{sec.label}</span>
             <h2 className="text-4xl md:text-5xl font-bold mt-2 mb-4">
-              Game <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">{sec.title}</span>
+              <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">{sec.title}</span>
             </h2>
             <p className="text-gray-400 max-w-2xl mx-auto">{sec.description}</p>
           </div>

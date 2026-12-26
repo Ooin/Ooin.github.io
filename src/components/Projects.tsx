@@ -26,7 +26,7 @@ function ProjectCard({ project, index }: { project: { title: string; image: stri
           />
           <div className="absolute top-4 right-4">
             <span className={`px-3 py-1 rounded-full text-xs font-medium border ${statusColors[project.status] || statusColors["early-work"]}`}>
-              {project.status.replace("-", " ")}
+              {sec.statuses?.[project.status] ?? project.status.replace("-", " ")}
             </span>
           </div>
           <div className="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
