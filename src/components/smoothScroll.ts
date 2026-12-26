@@ -8,7 +8,11 @@
  * Any wheel, touch or key input from the user cancels it.
  */
 
-const NAV_OFFSET = 64;
+// Height of the sticky top bar when it is shown (phones and tablets only).
+function navOffset() {
+  const bar = document.querySelector<HTMLElement>("[data-topbar]");
+  return bar && getComputedStyle(bar).display !== "none" ? bar.offsetHeight : 0;
+}
 
 // Strong ease-in-out (cubic-bezier(0.77, 0, 0.175, 1) approximated as quart)
 const easeInOutQuart = (t: number) =>
@@ -17,7 +21,7 @@ const easeInOutQuart = (t: number) =>
 let cancelCurrent: (() => void) | null = null;
 
 function targetY(el: HTMLElement) {
-  return Math.max(0, el.getBoundingClientRect().top + window.scrollY - NAV_OFFSET);
+  return Math.max(0, el.getBoundingClientRect().top + window.scrollY - navOffset());
 }
 
 export function scrollToId(id: string) {
@@ -30,7 +34,7 @@ export function scrollToId(id: string) {
     if (id) history.replaceState(null, "", `#${id}`);
     else history.replaceState(null, "", window.location.pathname);
     if (el) {
-      const heading = el.querySelector<HTMLElement>("h2") ?? el;
+      const heading = el.querySelector<HTMLElement>("h1, h2") ?? el;
       if (!heading.hasAttribute("tabindex")) heading.setAttribute("tabindex", "-1");
       heading.focus({ preventScroll: true });
     }

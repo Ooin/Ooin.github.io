@@ -55,6 +55,12 @@
   section[id] {
     scroll-margin-top: 65px;
   }
+
+  @media (min-width: 1024px) {
+    section[id] {
+      scroll-margin-top: 0;
+    }
+  }
 }
 
 /* Narrow display face for headings and figures */

@@ -11,8 +11,8 @@ export default function Hero() {
   const about = t.data.about;
 
   return (
-    <header className="bg-mustard">
-      <div className="mx-auto grid max-w-6xl content-center gap-x-12 px-5 pb-16 pt-8 sm:px-8 md:min-h-[calc(100svh-4rem)] md:grid-cols-[minmax(0,1fr)_auto] md:py-20">
+    <header id="top" className="bg-mustard">
+      <div className="mx-auto grid max-w-6xl content-center gap-x-12 px-5 pb-16 pt-8 sm:px-8 md:min-h-[calc(100svh-4rem)] lg:min-h-svh md:grid-cols-[minmax(0,1fr)_auto] md:py-20">
         <div className="hero-in md:col-start-2 md:row-span-2 md:row-start-1 md:self-center" style={{ animationDelay: "60ms" }}>
           <img
             src="/images/avatars/avatar.jpg"
