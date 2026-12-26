@@ -1,98 +1,121 @@
-import { projects, type Project } from "@/data/projects";
+"use client";
+
+import { useLocale } from "@/context/LanguageContext";
 import Reveal from "./Reveal";
 
-const statusColors = {
-  "in-development": "bg-yellow-500/20 text-yellow-300 border-yellow-500/30",
-  "released": "bg-green-500/20 text-green-300 border-green-500/30",
-  "prototype": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-  "archived": "bg-gray-500/20 text-gray-400 border-gray-500/30",
-  "early-work": "bg-purple-500/20 text-purple-300 border-purple-500/30",
+type Project = {
+  title: string;
+  image: string;
+  description: string;
+  link?: string;
+  status: string;
+  tags?: string[];
 };
 
-function ProjectCard({ project, index }: { project: Project; index: number }) {
+const statusDot: Record<string, string> = {
+  "in-development": "bg-mustard",
+  released: "bg-[#3f8f5a]",
+  prototype: "bg-thread",
+  archived: "bg-ink-faint",
+  "early-work": "bg-ink-faint",
+};
+
+function ProjectCard({ project, featured }: { project: Project; featured?: boolean }) {
+  const { t } = useLocale();
+  const sec = t.sections.projects;
+  const status = sec.statuses?.[project.status] ?? project.status.replace("-", " ");
+
   return (
-    <Reveal delay={index * 100}>
-      <div className="group relative bg-gray-800/50 backdrop-blur-sm border border-gray-700/50 rounded-2xl overflow-hidden hover:border-blue-500/30 transition-all hover:shadow-xl hover:shadow-blue-500/10 hover:-translate-y-1">
-        <div className="relative aspect-video overflow-hidden">
-          <img
-            src={project.image}
-            alt={project.title}
-            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-          />
-          <div className="absolute top-4 right-4">
-            <span className={`px-3 py-1 rounded-full text-xs font-medium border ${statusColors[project.status]}`}>
-              {project.status.replace("-", " ")}
-            </span>
-          </div>
-          <div className="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
-            {project.link ? (
-              <a
-                href={project.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-400 hover:text-blue-300 font-medium flex items-center gap-2"
-              >
-                View Project <i className="fas fa-external-link-alt text-sm"></i>
-              </a>
-            ) : (
-              <span className="text-gray-400 italic">In Development</span>
-            )}
-          </div>
-        </div>
-        <div className="p-6">
-          <div className="flex items-center gap-2 mb-2">
-            <h3 className="text-lg font-semibold text-white group-hover:text-blue-400 transition-colors">
+    <article
+      className={`project-card relative flex h-full flex-col overflow-hidden rounded-[4px] border border-line bg-sheet ${
+        featured ? "md:grid md:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)]" : ""
+      }`}
+    >
+      <div className={`overflow-hidden border-b border-line bg-ink ${featured ? "md:border-b-0 md:border-r" : ""}`}>
+        <img
+          src={project.image}
+          alt=""
+          loading="lazy"
+          className={`h-full w-full object-cover ${featured ? "aspect-video md:aspect-auto md:min-h-[22rem]" : "aspect-video"}`}
+        />
+      </div>
+
+      <div className={`flex flex-1 flex-col p-5 ${featured ? "md:p-8" : ""}`}>
+        <p className="flex items-center gap-2 text-sm font-semibold text-ink-soft">
+          <span className={`h-2.5 w-2.5 rounded-[2px] ${statusDot[project.status] ?? "bg-ink-faint"}`} aria-hidden="true" />
+          {status}
+        </p>
+
+        <h3 className={`display mt-3 leading-[1] text-balance ${featured ? "text-[2.6rem] md:text-5xl" : "text-[1.85rem]"}`}>
+          {project.link ? (
+            <a href={project.link} target="_blank" rel="noopener noreferrer" className="stretched-link">
               {project.title}
-            </h3>
-          </div>
-          <p className="text-gray-400 text-sm leading-relaxed mb-4">{project.description}</p>
+            </a>
+          ) : (
+            project.title
+          )}
+        </h3>
+
+        <p className={`mt-3 text-ink-soft text-pretty ${featured ? "md:text-lg" : ""}`}>{project.description}</p>
+
+        <div className="mt-auto flex flex-wrap items-end justify-between gap-x-4 gap-y-3 pt-5">
           {project.tags && (
-            <div className="flex flex-wrap gap-2">
-              {project.tags.map((tag) => (
-                <span key={tag} className="px-2 py-1 bg-gray-700/50 text-gray-400 rounded text-xs">
-                  {tag}
-                </span>
-              ))}
-            </div>
+            <p className="text-sm text-ink-faint">{project.tags.join(" · ")}</p>
+          )}
+          {project.link ? (
+            <span className="text-sm font-semibold underline decoration-mustard decoration-2 underline-offset-4" aria-hidden="true">
+              {sec.viewProject} <i className="fas fa-arrow-up-right-from-square ml-1 text-xs"></i>
+            </span>
+          ) : (
+            <span className="text-sm font-semibold text-ink-faint">{sec.inDevelopment}</span>
           )}
         </div>
       </div>
-    </Reveal>
+    </article>
   );
 }
 
 export default function Projects() {
+  const { t } = useLocale();
+  const sec = t.sections.projects;
+  const [first, ...rest] = t.data.projects;
+
   return (
-    <section id="projects" className="py-24 px-6 bg-gray-900/50">
-      <div className="max-w-6xl mx-auto">
+    <section id="projects" aria-labelledby="projects-heading" className="border-t border-line bg-white/40">
+      <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 md:py-24">
         <Reveal>
-          <div className="text-center mb-16">
-            <span className="text-blue-400 text-sm tracking-widest uppercase">Things I've built</span>
-            <h2 className="text-4xl md:text-5xl font-bold mt-2 mb-4">
-              Featured <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">Projects</span>
+          <header className="mb-10 grid gap-3 md:grid-cols-[minmax(0,1fr)_minmax(0,24rem)] md:items-end md:gap-10">
+            <h2 id="projects-heading" className="display text-[2.75rem] sm:text-6xl text-balance">
+              {sec.title}
             </h2>
-            <p className="text-gray-400 max-w-2xl mx-auto">
-              A showcase of my work spanning game development, web apps, and creative experiments
+            <p className="text-ink-soft text-pretty">
+              <span className="font-semibold text-ink">{sec.label}.</span> {sec.description}
             </p>
-          </div>
+          </header>
         </Reveal>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
-          {projects.map((project, index) => (
-            <ProjectCard key={index} project={project} index={index} />
+        <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          {first && (
+            <li className="md:col-span-2 lg:col-span-3">
+              <Reveal className="h-full">
+                <ProjectCard project={first} featured />
+              </Reveal>
+            </li>
+          )}
+          {rest.map((project, index) => (
+            <li key={project.title}>
+              <Reveal delay={(index % 3) * 60} className="h-full">
+                <ProjectCard project={project} />
+              </Reveal>
+            </li>
           ))}
-        </div>
+        </ul>
 
         <Reveal>
-          <div className="text-center">
-            <a
-              href="https://github.com/ooin"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-8 py-3 bg-gray-800 hover:bg-gray-700 border border-gray-700 hover:border-gray-500 rounded-full text-gray-300 hover:text-white transition-all hover:scale-105"
-            >
-              <i className="fab fa-github text-lg"></i>
-              See More on GitHub
+          <div className="mt-10">
+            <a href="https://github.com/ooin" target="_blank" rel="noopener noreferrer" className="btn btn-line">
+              <i className="fab fa-github text-lg" aria-hidden="true"></i>
+              {sec.seeMoreGithub}
             </a>
           </div>
         </Reveal>

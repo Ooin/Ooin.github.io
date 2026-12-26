@@ -1,0 +1,222 @@
+{
+  "nav": [
+    { "href": "#about", "label": "Sobre mi" },
+    { "href": "#skills", "label": "Habilitats" },
+    { "href": "#experience", "label": "Experiència" },
+    { "href": "#projects", "label": "Projectes" },
+    { "href": "#education", "label": "Formació" }
+  ],
+  "hero": {
+    "greeting": "Hola Món, sóc",
+    "discover": "Descobreix-me",
+    "downloadCv": "Descarrega CV"
+  },
+  "sections": {
+    "about": { "label": "Sobre mi", "title": "Qui sóc", "description": "Una visió ràpida de qui sóc i què faig" },
+    "achievements": { "label": "Per què contractar-me", "title": "Assoliments clau", "description": "Un resum del que aporto" },
+    "skills": { "label": "Què aporto", "title": "Les meves habilitats", "description": "Un conjunt d'eines versàtil construït durant anys d'experiència diversa en desenvolupament", "categories": ["Desenvolupament de jocs", "Tecnologia empresarial", "Eines i IDEs", "Habilitats toves", "Idiomes"] },
+    "experience": { "label": "On he treballat", "title": "Experiència", "description": "El meu recorregut professional per la indústria tecnològica" },
+    "projects": { "label": "El que he creat", "title": "Projectes destacats", "description": "Una mostra del meu treball en desenvolupament de jocs, aplicacions web i experiments creatius", "viewProject": "Veure projecte", "inDevelopment": "En desenvolupament", "seeMoreGithub": "Més a GitHub", "statuses": { "in-development": "En desenvolupament", "released": "Publicat", "prototype": "Prototip", "archived": "Arxivat", "early-work": "Primers treballs" } },
+    "gameJams": { "label": "Prototipat ràpid", "title": "Game Jams", "description": "Reptes de desenvolupament ràpid de jocs que posen a prova la creativitat sota pressió", "theme": "Tema", "viewProject": "Veure projecte" },
+    "education": { "label": "Formació acadèmica", "title": "Formació" }
+  },
+  "footer": {
+    "rights": "Tots els drets reservats."
+  },
+  "a11y": {
+    "openMenu": "Obre el menú",
+    "closeMenu": "Tanca el menú",
+    "language": "Idioma",
+    "navigation": "Seccions"
+  },
+  "cv": {
+    "printBtn": "Imprimir / PDF",
+    "sectionLabels": {
+      "about": "Sobre mi",
+      "experience": "Experiència",
+      "education": "Formació",
+      "projects": "Projectes"
+    }
+  },
+  "data": {
+    "about": {
+      "name": "Marc Anglés",
+      "title": "Desenvolupador de jocs | Especialista en Unity i Unreal",
+      "tagline": "creant experiències interactives amb Unity i Unreal Engine, entusiasta dels jocs de taula, maker i patinador en línia.",
+      "description": "<b>Desenvolupador de jocs</b> amb <b>més de 9 anys</b> d'experiència en programació, incloent <b>més de 2 anys</b> en Unity/Unreal Engine. Actualment treballant a Nakshisoft mentre col·laboro en un projecte de tower defense voxel amb arquitectura personalitzada.<br/>\n    Vaig estudiar Enginyeria Informàtica a la <b>UB - Universitat de Barcelona</b>.<br/>\n    Vaig lliurar sistemes interactius per al <b>Museu d'Història Natural de Qatar</b>, vaig desenvolupar múltiples prototipus de jocs i vaig contribuir a infraestructura cloud empresarial que serveix milers d'usuaris.<br/>\n    Ben versat en <a href=\"https://agilemanifesto.org\">Metodologia Àgil</a>, amb experiència liderant iniciatives tècniques i gestionant desplegaments per a equips distribuïts.<br/>\n    Quan no estic programant, cuido gatets orfes amb la meva parella, gaudeixo dels jocs de taula, la fusteria i el patinatge en línia.",
+      "cvDescription": "Desenvolupador de jocs amb més de 9 anys d'experiència incloent Unity/Unreal Engine. Graduat en Enginyeria Informàtica per la Universitat de Barcelona. Vaig lliurar sistemes interactius per al Museu d'Història Natural de Qatar.",
+      "personalTraits": ["Programador de jocs", "Serious Games", "Especialista en Unity", "Desenvolupador Unreal", "Aprenent ràpid", "Mentalitat d'enginyeria", "Solucionador de problemes", "Jugador d'equip", "Cuidador de gatets voluntari", "Entusiasta culinari", "Entusiasta d'impressió 3D", "Dissenyador de jocs de taula"]
+    },
+    "experience": [
+      {
+        "title": "Consultor IT i desenvolupador Unity",
+        "company": "Nakshisoft",
+        "logo": "/images/logos/nakshi.png",
+        "period": "Octubre 2024 - actualitat",
+        "description": "Treballant a temps complet com a consultor IT i tècnic. Ajudo als nostres clients creant solucions personalitzades per a les seves necessitats informàtiques com ara personalització d'ERP en Python, Javascript i CSS, migració de dades amb golang, desplegament de xarxa i infraestructura cloud i més. Col·laboro en el desenvolupament d'un projecte apassionant a Unity, un tower defense d'estil voxel. El projecte es centra fortament en la seva arquitectura utilitzant un disseny propi.",
+        "cvDescription": "Consultor IT i desenvolupador Unity. Creant solucions personalitzades (ERP, migració de dades, infraestructura cloud) i col·laborant en un joc tower defense voxel."
+      },
+      {
+        "title": "Desenvolupador Cloud",
+        "company": "GFT Iberia",
+        "logo": "/images/logos/GFT_logo.jpeg",
+        "period": "Octubre 2017 - Setembre 2024",
+        "description": "Aquest equip desenvolupava una versió personalitzada i nativa d'Openshift per a Google Cloud. Treballàvem amb github actions i Terraform per desplegar solucions en fusionar canvis a la branca principal.",
+        "cvDescription": "Desenvolupador cloud treballant en una versió personalitzada d'OpenShift per a Google Cloud. Ús de GitHub Actions i Terraform per a CI/CD.",
+        "roles": [
+          {
+            "title": "Administrador de Salesforce i Kimble",
+            "description": "Implementació de noves funcionalitats a l'organització Salesforce de l'empresa. També vaig ajudar a gestionar el desplegament d'actualitzacions dels proveïdors de solucions. Atenció a tota l'empresa centrant-me en problemes tècnics més que funcionals. Era el principal responsable d'aquestes tasques a l'equip."
+          },
+          {
+            "title": "Desenvolupador Java Junior",
+            "description": "Un projecte legacy per a Deutsche Bank Espanya i Portugal. Vam desenvolupar noves funcionalitats amb JSP i Spring per a la calculadora d'hipoteques i préstecs interna de DB. Les tasques de l'equip es gestionaven amb Agile i es registraven amb un tauler Jira vinculat als commits de git. També vam utilitzar Spring Boot per implementar APIs RESTful com a part de la modernització del projecte."
+          }
+        ]
+      },
+      {
+        "title": "Desenvolupador Junior Unity i Unreal Engine 4",
+        "company": "3DTechOmegaZeta",
+        "logo": "/images/logos/3DTechOmegaZeta_logo.png",
+        "period": "Juliol 2016 - Juny 2017",
+        "description": "Desenvolupament d'un model 3D de proteïnes i altres sistemes biològics interactius amb Unity i Unreal Engine. També vaig col·laborar en un mock per a una demo Android VR del sistema a Unity. Vaig desenvolupar dos sistemes de pantalla interactiva per al Museu d'Història Natural de Doha, Qatar, en Mono i Unreal.",
+        "cvDescription": "Vaig desenvolupar models 3D interactius i sistemes de visualització per a museus utilitzant Unity, Unreal Engine i Mono."
+      },
+      {
+        "title": "Desenvolupador Java Junior",
+        "company": "GFT Iberia",
+        "logo": "/images/logos/GFT_logo.jpeg",
+        "period": "Juny 2015 - Juliol 2016",
+        "description": "La meva primera feina com a desenvolupador. Treballàvem amb Java EE i Spring per a un projecte de 20 anys per a Deutsche Bank Alemanya. Com que l'equip era bastant gran, les reunions àgils eren una part important per al bon funcionament del projecte.",
+        "cvDescription": "Primer rol com a desenvolupador Java utilitzant Java EE i Spring en un projecte legacy de Deutsche Bank."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Puzzle Maker",
+        "image": "/images/projects/puzzlemaker.png",
+        "description": "Un clon de OneUp Puzzle amb capacitats de pencilmark i teclat facilitat per a smartphone. Té inici de sessió i un dissenyador de trencaclosques. Desenvolupat en Next.js.",
+        "link": "https://ooin.github.io/PuzzleMaker/",
+        "status": "released",
+        "tags": ["Next.js", "React", "Typescript"]
+      },
+      {
+        "title": "Voxel Defense",
+        "image": "/images/projects/voxeldefense.png",
+        "description": "Tower defense lleuger amb arquitectura personalitzada. Sense entrada d'artista: tots els models i efectes creats al motor utilitzant Unity.",
+        "status": "in-development",
+        "tags": ["Unity", "Arquitectura personalitzada", "Art Voxel"]
+      },
+      {
+        "title": "Projecte de Programació Junior Unity",
+        "image": "/images/projects/ProgramminTheory.png",
+        "description": "Projecte educatiu que demostra els principis de POO: Abstracció, Encapsulació, Herència i Polimorfisme a Unity.",
+        "link": "https://github.com/Ooin/Programming-Theory-in-Action",
+        "status": "released",
+        "tags": ["Unity", "C#", "Educació"]
+      },
+      {
+        "title": "React Refs and Portals",
+        "image": "/images/projects/reactRefsAndPortals.png",
+        "description": "Joc basat en navegador que explora React Refs i Portals - una immersió profunda en les funcionalitats avançades de React.",
+        "link": "https://github.com/Ooin/ReactRefsAndPortals",
+        "status": "released",
+        "tags": ["React", "TypeScript", "Mecàniques de joc"]
+      },
+      {
+        "title": "Quarto UE4",
+        "image": "/images/projects/quarto.gif",
+        "description": "Prototipus de joc de taula en UE4 Blueprints, desenvolupat en un parell de setmanes com a projecte de refresc.",
+        "link": "https://dtritus.itch.io/quarto-in-ue",
+        "status": "released",
+        "tags": ["Unreal Engine 4", "Blueprints", "Joc de taula"]
+      },
+      {
+        "title": "Projecte de Final de Carrera - Generador de Terreny",
+        "image": "/images/projects/TFG.png",
+        "description": "Generador de terreny a Unity utilitzant soroll gaussià. Genera subconjunts d'illes aleatòries exportables com a mapes d'altitud en escala de grisos.",
+        "link": "https://github.com/Ooin/TFG2015",
+        "status": "early-work",
+        "tags": ["Unity", "C#", "Generació procedural"]
+      },
+      {
+        "title": "Lightless - Global Game Jam 2014",
+        "image": "/images/projects/lightless.png",
+        "description": "Shooter de desplaçament lateral sobre malsons. Vaig col·laborar amb desconeguts al GGJ2014 utilitzant Raylib.",
+        "link": "https://github.com/Ooin/GameJam2014",
+        "status": "early-work",
+        "tags": ["Raylib", "C++", "Game Jam"]
+      }
+    ],
+    "education": [
+      {
+        "title": "Grau en Enginyeria Informàtica",
+        "institution": "Universitat de Barcelona (2011 - 2015)",
+        "logo": "/images/logos/ub.jpeg",
+        "period": "2011 - 2015"
+      },
+      {
+        "title": "Desarrollo de juegos con Unreal Engine de 0 a profesional",
+        "institution": "Udemy, Carlos Coronado (2024)",
+        "logo": "/images/logos/udemy.png",
+        "period": "2024"
+      },
+      {
+        "title": "Curs introductori de Java",
+        "institution": "Luz TI (2015)",
+        "logo": "/images/logos/luzti.jpeg",
+        "period": "2015"
+      },
+      {
+        "title": "Google Cloud: Associate Cloud Engineer",
+        "institution": "En línia, Google Platform (2023)",
+        "logo": "/images/logos/gcp.png",
+        "period": "2023"
+      },
+      {
+        "title": "Unity Junior Programmer",
+        "institution": "En línia, Unity Technologies (2025)",
+        "logo": "/images/logos/unity-junior-programmer.png",
+        "period": "2025"
+      }
+    ],
+    "achievements": [
+      {
+        "icon": "fa-gamepad",
+        "title": "Més de 9 anys de desenvolupament",
+        "description": "Des de Java empresarial fins a jocs Unity/Unreal - adaptat a múltiples tecnologies"
+      },
+      {
+        "icon": "fa-museum",
+        "title": "Sistemes per a museus lliurats",
+        "description": "Construïts sistemes interactius de 3 pantalles per al Museu d'Història Natural de Qatar"
+      },
+      {
+        "icon": "fa-code-branch",
+        "title": "Més de 50 repositoris a GitHub",
+        "description": "Contribuïdor actiu amb prototipus de jocs, eines i projectes d'aprenentatge"
+      },
+      {
+        "icon": "fa-users",
+        "title": "Equips multifuncionals",
+        "description": "Vaig liderar iniciatives tècniques a GFT (600+ empleats) i Nakshisoft"
+      }
+    ],
+    "skills": {
+      "gameDev": ["Unity", "Unreal Engine 4/5", "C#", "C++", "Arquitectura de jocs", "MonoGame", "Godot", "Programació de shaders", "Matemàtiques 3D", "Game Jams"],
+      "enterprise": ["Spring Boot", "Java", "RESTful APIs", "Docker", "Terraform", "Google Cloud", "Salesforce", "JavaScript", "Python", "Go"],
+      "tools": ["IntelliJ IDEA", "Visual Studio", "Git", "Jira", "Blender (bàsic)", "Tailwind CSS", "Bootstrap", "PL/SQL"],
+      "soft": ["Solucionador de problemes", "Jugador d'equip", "Aprenent ràpid", "Àgil/Scrum", "Defensor del codi net"],
+      "spoken": ["Castellà natiu", "Català natiu", "Anglès fluid"]
+    },
+    "gameJams": [
+      {
+        "title": "Global Game Jam 2014",
+        "year": "2014",
+        "description": "Vaig crear 'Lightless' - un shooter de desplaçament lateral sobre malsons utilitzant Raylib. Primera experiència en game jam.",
+        "link": "https://github.com/Ooin/GameJam2014",
+        "theme": "No veiem les coses com són, les veiem com som"
+      }
+    ]
+  }
+}
