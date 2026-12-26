@@ -23,6 +23,12 @@
   "footer": {
     "rights": "Tots els drets reservats."
   },
+  "a11y": {
+    "openMenu": "Obre el menú",
+    "closeMenu": "Tanca el menú",
+    "language": "Idioma",
+    "navigation": "Seccions"
+  },
   "cv": {
     "printBtn": "Imprimir / PDF",
     "sectionLabels": {

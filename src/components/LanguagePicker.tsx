@@ -8,30 +8,36 @@ const languages: { code: Locale; label: string }[] = [
   { code: "es", label: "ES" },
 ];
 
+/**
+ * Segmented EN / CA / ES control. Colours come from currentColor so the
+ * same control works on the portfolio and on the black-and-white CV.
+ */
 export default function LanguagePicker() {
-  const { locale, setLocale } = useLocale();
+  const { locale, setLocale, t } = useLocale();
 
   return (
-    <div className="flex items-center gap-1">
-      {languages.map(({ code, label }) => (
-        <button
-          key={code}
-          onClick={() => setLocale(code)}
-          className={`flex items-center gap-1.5 px-2 py-1 text-xs rounded transition-all ${
-            locale === code
-              ? "bg-blue-500/20 text-blue-400 border border-blue-500/40"
-              : "text-gray-500 hover:text-gray-300 border border-transparent hover:border-gray-600"
-          }`}
-          aria-label={code.toUpperCase()}
-        >
-          <img
-            src={`/images/flags/${code}.svg`}
-            alt={label}
-            className="w-4 h-3 object-cover rounded-[2px]"
-          />
-          {label}
-        </button>
-      ))}
+    <div
+      role="group"
+      aria-label={t.a11y.language}
+      className="inline-flex rounded-[4px] border-2 border-current p-0.5 text-sm font-semibold"
+    >
+      {languages.map(({ code, label }) => {
+        const active = locale === code;
+        return (
+          <button
+            key={code}
+            type="button"
+            lang={code}
+            onClick={() => setLocale(code)}
+            aria-pressed={active}
+            className={`min-h-8 min-w-10 rounded-[2px] px-2 leading-none transition-[background-color,color] duration-150 ${
+              active ? "lang-active" : "lang-idle"
+            }`}
+          >
+            {label}
+          </button>
+        );
+      })}
     </div>
   );
 }

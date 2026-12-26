@@ -23,6 +23,12 @@
   "footer": {
     "rights": "All rights reserved."
   },
+  "a11y": {
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "navigation": "Sections"
+  },
   "cv": {
     "printBtn": "Print / PDF",
     "sectionLabels": {

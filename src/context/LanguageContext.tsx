@@ -99,6 +99,7 @@ export interface LocaleData {
   hero: { greeting: string; discover: string; downloadCv: string };
   sections: Record<string, SectionText>;
   footer: FooterText;
+  a11y: { openMenu: string; closeMenu: string; language: string; navigation: string };
   cv: CVText;
   data: {
     about: AboutData;

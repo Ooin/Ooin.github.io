@@ -18,7 +18,7 @@ export default function CVPage() {
     <div className="cv-page">
       <div className="cv-toolbar print-hidden">
         <LanguagePicker />
-        <button className="cv-print-btn" onClick={printPage}>
+        <button type="button" className="cv-print-btn" onClick={printPage}>
           {t.cv.printBtn}
         </button>
       </div>
