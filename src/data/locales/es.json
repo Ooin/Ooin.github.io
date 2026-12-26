@@ -18,7 +18,6 @@
     "experience": { "label": "Dónde he trabajado", "title": "Experiencia", "description": "Mi recorrido profesional por la industria tecnológica" },
     "projects": { "label": "Lo que he creado", "title": "Proyectos destacados", "description": "Una muestra de mi trabajo en desarrollo de juegos, aplicaciones web y experimentos creativos", "viewProject": "Ver proyecto", "inDevelopment": "En desarrollo", "seeMoreGithub": "Más en GitHub", "statuses": { "in-development": "En desarrollo", "released": "Publicado", "prototype": "Prototipo", "archived": "Archivado", "early-work": "Primeros trabajos" } },
     "gameJams": { "label": "Prototipado rápido", "title": "Game Jams", "description": "Retos de desarrollo rápido de juegos que ponen a prueba la creatividad bajo presión", "theme": "Tema", "viewProject": "Ver proyecto" },
-    "currentlyPlaying": { "label": "Qué estoy jugando", "title": "Jugando ahora", "hoursPlayed": "horas jugadas", "viewOnSteam": "Ver en Steam" },
     "education": { "label": "Formación académica", "title": "Formación" }
   },
   "footer": {
@@ -212,13 +211,6 @@
         "link": "https://github.com/Ooin/GameJam2014",
         "theme": "No vemos las cosas como son, las vemos como somos"
       }
-    ],
-    "currentlyPlaying": {
-      "title": "Slay the Spire 2",
-      "platform": "Steam (Early Access)",
-      "image": "/images/games/slay-the-spire-2.jpg",
-      "review": "La secuela mejora el roguelike deckbuilder original con nuevos personajes, mecánicas y una rejugabilidad infinita. Actualmente adicto a las ascensiones del 'Watcher'.",
-      "steamLink": "https://store.steampowered.com/app/3100000/Slay_the_Spire_2/"
-    }
+    ]
   }
 }

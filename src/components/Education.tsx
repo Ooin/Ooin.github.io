@@ -32,7 +32,7 @@ export default function Education() {
   const sec = t.sections.education;
 
   return (
-    <section id="education" className="py-24 px-6">
+    <section id="education" className="py-24 px-6 bg-gray-900/50">
       <div className="max-w-6xl mx-auto">
         <Reveal>
           <div className="text-center mb-16">

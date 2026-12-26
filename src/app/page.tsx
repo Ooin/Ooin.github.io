@@ -6,7 +6,6 @@ import Skills from "@/components/Skills";
 import Experience from "@/components/Experience";
 import Projects from "@/components/Projects";
 import GameJams from "@/components/GameJams";
-import CurrentlyPlaying from "@/components/CurrentlyPlaying";
 import Education from "@/components/Education";
 import Footer from "@/components/Footer";
 
@@ -22,7 +21,6 @@ export default function Home() {
         <Experience />
         <Projects />
         <GameJams />
-        <CurrentlyPlaying />
         <Education />
       </main>
       <Footer />

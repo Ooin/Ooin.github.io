@@ -18,7 +18,6 @@
     "experience": { "label": "Where I've worked", "title": "Experience", "description": "My professional journey through the tech industry" },
     "projects": { "label": "Things I've built", "title": "Featured Projects", "description": "A showcase of my work spanning game development, web apps, and creative experiments", "viewProject": "View Project", "inDevelopment": "In Development", "seeMoreGithub": "See More on GitHub", "statuses": { "in-development": "In development", "released": "Released", "prototype": "Prototype", "archived": "Archived", "early-work": "Early work" } },
     "gameJams": { "label": "Rapid prototyping", "title": "Game Jams", "description": "Quick game development challenges that test creativity under pressure", "theme": "Theme", "viewProject": "View Project" },
-    "currentlyPlaying": { "label": "What I'm playing", "title": "Currently Playing", "hoursPlayed": "hours played", "viewOnSteam": "View on Steam" },
     "education": { "label": "Academic background", "title": "Education" }
   },
   "footer": {
@@ -212,13 +211,6 @@
         "link": "https://github.com/Ooin/GameJam2014",
         "theme": "We don't see things as they are, we see them as we are"
       }
-    ],
-    "currentlyPlaying": {
-      "title": "Slay the Spire 2",
-      "platform": "Steam (Early Access)",
-      "image": "/images/games/slay-the-spire-2.jpg",
-      "review": "The sequel improves on the original roguelike deckbuilder with new characters, mechanics, and endless replayability. Currently addicted to the 'Watcher' ascension runs.",
-      "steamLink": "https://store.steampowered.com/app/3100000/Slay_the_Spire_2/"
-    }
+    ]
   }
 }

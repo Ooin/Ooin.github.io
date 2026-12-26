@@ -20,8 +20,6 @@ interface SectionText {
   inDevelopment?: string;
   seeMoreGithub?: string;
   theme?: string;
-  hoursPlayed?: string;
-  viewOnSteam?: string;
   statuses?: Record<string, string>;
 }
 
@@ -96,14 +94,6 @@ interface GameJamData {
   theme?: string;
 }
 
-interface CurrentlyPlayingData {
-  title: string;
-  platform: string;
-  image: string;
-  review: string;
-  steamLink?: string;
-}
-
 export interface LocaleData {
   nav: NavLink[];
   hero: { greeting: string; discover: string; downloadCv: string };
@@ -118,7 +108,6 @@ export interface LocaleData {
     achievements: AchievementData[];
     skills: SkillsData;
     gameJams: GameJamData[];
-    currentlyPlaying: CurrentlyPlayingData;
   };
 }
 
